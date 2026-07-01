@@ -1,11 +1,7 @@
 import json
 import os
 
-ARQUIVO = "usuarios.json"
-
-# ==========================
-# FUNÇÕES DE ARQUIVO
-# ==========================
+ARQUIVO = "usuarioss.json"
 
 def carregar_dados():
     if os.path.exists(ARQUIVO):
@@ -21,10 +17,6 @@ def salvar_dados():
 
 usuarios = carregar_dados()
 
-
-# ==========================
-# FUNÇÕES VISUAIS
-# ==========================
 
 def linha():
     print("=" * 50)
@@ -44,10 +36,6 @@ def pausar():
     input("\nPressione ENTER para continuar...")
 
 
-# ==========================
-# MENU
-# ==========================
-
 def exibir_menu():
     titulo("SISTEMA BANCÁRIO")
 
@@ -57,16 +45,12 @@ def exibir_menu():
 [3] Sacar
 [4] Transferir
 [5] Ver extrato
-[6] Listar usuários
+[6] Lista de usuários
 [0] Sair
 """)
 
     linha_menor()
 
-
-# ==========================
-# FUNÇÕES DO SISTEMA
-# ==========================
 
 def cadastrar_usuario():
     titulo("CADASTRO DE USUÁRIO")
@@ -254,7 +238,6 @@ def extrato():
 
     pausar()
 
-
 def listar_usuarios():
     titulo("LISTA DE USUÁRIOS")
 
@@ -284,10 +267,6 @@ def sair():
 
     return False
 
-
-# ==========================
-# INÍCIO DO PROGRAMA
-# ==========================
 
 while True:
     exibir_menu()
